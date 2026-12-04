@@ -1,0 +1,6 @@
+{
+  "name": "AAVRAN | Premium Bed & Bath Linen",
+  "description": "AAVRAN - Premium Bed & Bath Linen for a Beautiful Home. Shop high-quality bedsheets, towels, bath mats and cushions in Vikhroli East, Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
